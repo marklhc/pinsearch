@@ -41,7 +41,7 @@ search has something to find.
 ``` r
 
 library(lavaan)
-#> This is lavaan 0.7-3
+#> This is lavaan 0.7-4
 #> lavaan is FREE software! Please report any bugs.
 library(pinsearch)
 library(MASS, include.only = "mvrnorm")
@@ -86,7 +86,7 @@ final partial invariance model is
 ``` r
 
 summary(ps$`Partial Invariance Fit`)
-#> lavaan 0.7-3 ended normally after 27 iterations
+#> lavaan 0.7-4 ended normally after 27 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -185,7 +185,7 @@ Effect sizes for the flagged item follow the usual workflow:
 pinSearch(mod, data = df, group = "group",
           type = "intercepts", effect_size = TRUE)
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 27 iterations
+#> lavaan 0.7-4 ended normally after 27 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB

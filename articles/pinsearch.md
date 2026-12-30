@@ -32,7 +32,7 @@ of searching for a partial strict invariance model.
 
 library(pinsearch)
 library(lavaan)
-#> This is lavaan 0.7-3
+#> This is lavaan 0.7-4
 #> lavaan is FREE software! Please report any bugs.
 mod <-
     " visual  =~ x1 + x2 + x3
@@ -63,7 +63,7 @@ And the final partial invariance model
 
 ps1$`Partial Invariance Fit` |>
     summary()
-#> lavaan 0.7-3 ended normally after 64 iterations
+#> lavaan 0.7-4 ended normally after 64 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -225,7 +225,7 @@ pinSearch(mod,
     effect_size = TRUE
 )
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 64 iterations
+#> lavaan 0.7-4 ended normally after 64 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -310,7 +310,7 @@ ps2 <-
     )
 ps2
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 55 iterations
+#> lavaan 0.7-4 ended normally after 55 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -367,7 +367,7 @@ pinSearch(mod2,
     effect_size = TRUE
 )
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 59 iterations
+#> lavaan 0.7-4 ended normally after 59 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -422,7 +422,7 @@ pinSearch(mod2,
     effect_size = TRUE
 )
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 59 iterations
+#> lavaan 0.7-4 ended normally after 59 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB
@@ -486,7 +486,7 @@ pinSearch(mod2,
     control_fdr = TRUE
 )
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 55 iterations
+#> lavaan 0.7-4 ended normally after 55 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB

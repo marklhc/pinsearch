@@ -132,7 +132,7 @@ Structural Equation Modeling: A Multidisciplinary Journal, 14(3),
 
 ``` r
 library(lavaan)
-#> This is lavaan 0.7-3
+#> This is lavaan 0.7-4
 #> lavaan is FREE software! Please report any bugs.
 # Simulate random data
 set.seed(14) # for reproducible results
@@ -158,7 +158,7 @@ pinSearch(sam_config,
     type = "intercepts"
 )
 #> $`Partial Invariance Fit`
-#> lavaan 0.7-3 ended normally after 53 iterations
+#> lavaan 0.7-4 ended normally after 53 iterations
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB

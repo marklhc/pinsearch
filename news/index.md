@@ -1,6 +1,12 @@
 # Changelog
 
-## pinsearch (development version)
+## pinsearch 0.1.8
+
+- Model information is now read through lavaan’s public API
+  ([`lavNames()`](https://rdrr.io/pkg/lavaan/man/lavNames.html),
+  [`lavInspect()`](https://rdrr.io/pkg/lavaan/man/lavInspect.html))
+  instead of internal S4 slots, improving forward compatibility with
+  future lavaan versions.
 
 ## pinsearch 0.1.7
 
