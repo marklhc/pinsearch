@@ -1,4 +1,4 @@
-# pinsearch (development version)
+# pinsearch 0.1.8
 
 * Model information is now read through lavaan's public API
   (`lavNames()`, `lavInspect()`) instead of internal S4 slots, improving
