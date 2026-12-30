@@ -1,9 +1,9 @@
 get_ovnames <- function(object) {
-    object@pta$vnames$ov
+    lapply(seq_len(max(lavaan::parTable(object)$block)), function(b) lavaan::lavNames(object, "ov", block = b))
 }
 
 get_lvnames <- function(object) {
-    object@pta$vnames$lv
+    lapply(seq_len(max(lavaan::parTable(object)$block)), function(b) lavaan::lavNames(object, "lv", block = b))
 }
 
 scale_constraints <- function(inds,

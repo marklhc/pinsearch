@@ -260,7 +260,7 @@ dmacs_ordered <- function(thresholds, loadings,
 # Function to extract specific parameters
 getpt <- function(pt, type = c("load", "int", "thres", "uniq", "equality"),
                   ind_names) {
-    # ind_names <- object@pta$vnames$ov.ind[[1]]
+    # ind_names <- lavaan::lavNames(object, "ov.ind", block = 1)
     rowids <- numeric(0)
     type <- match.arg(type, several.ok = TRUE)
     if ("load" %in% type) {
@@ -443,7 +443,7 @@ to_mat_thresholds <- function(pars, ninv_ov, num_lvs) {
 #'   each non-invariant item on each latent variable.
 es_lavaan <- function(object, ...) {
     pt <- lavaan::parTable(object)
-    ind_names <- object@pta$vnames$ov.ind[[1]]
+    ind_names <- lavaan::lavNames(object, "ov.ind", block = 1)
     ordered <- length(lavaan::lavInspect(object, "ordered")) > 0
     if (ordered) {
         par_type <- c("load", "thres", "uniq")

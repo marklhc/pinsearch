@@ -228,7 +228,7 @@ pinSearch <- function(config_mod,
         args = c(list(model = config_mod, do.fit = FALSE), dots)
     )
     base_call <- stats::getCall(base_fit)
-    base_opt <- base_fit@Options
+    base_opt <- lavaan::lavInspect(base_fit, "options")
     if (grepl("group:", x = config_mod)) {
         group_as_block <- TRUE
         lv_names <- get_lvnames(base_fit)
@@ -351,7 +351,7 @@ pinSearch <- function(config_mod,
             new_fit <- fit_stage(pt0, eq_i, dots)
         }
         if (typei == "residual.covariances" &&
-            base_fit@test$standard$df >= new_fit@test$standard$df) {
+            lavaan::lavInspect(base_fit, "test")$standard$df >= lavaan::lavInspect(new_fit, "test")$standard$df) {
             next
         }
         lrt_base <- base_fit

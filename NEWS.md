@@ -1,5 +1,9 @@
 # pinsearch (development version)
 
+* Model information is now read through lavaan's public API
+  (`lavNames()`, `lavInspect()`) instead of internal S4 slots, improving
+  forward compatibility with future lavaan versions.
+
 # pinsearch 0.1.7
 
 * The test-level effect size in `dmacs()` and `dmacs_ordered()` now handles
